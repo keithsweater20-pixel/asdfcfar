@@ -1,0 +1,92 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "tpll.cagebuilder",
+    "name": "TPLL Builder",
+    "version": "v0.3.0",
+    "developer": "you",
+    "description": "Builds Cage mechs and runs sequence systems.",
+    "settings": {
+        "layers": {
+            "type": "int",
+            "name": "Layers (a)",
+            "default": 2,
+            "min": 1,
+            "max": 20
+        },
+        "b": {
+            "type": "int",
+            "name": "Last layer collisions (b)",
+            "default": 3,
+            "min": 1,
+            "max": 1000
+        },
+        "first-group": {
+            "type": "int",
+            "name": "First free group",
+            "default": 100,
+            "min": 1,
+            "max": 9000
+        },
+        "first-block": {
+            "type": "int",
+            "name": "First free block/item ID",
+            "default": 100,
+            "min": 1,
+            "max": 9000
+        },
+        "system": {
+            "type": "string",
+            "name": "System",
+            "default": "PrSS",
+            "one-of": [
+                "PrSS",
+                "LPrSS",
+                "HPrSS",
+                "BMS",
+                "Ack",
+                "Reordered Ack",
+                "Encoded Cage",
+                "Trio",
+                "PMS",
+                "Sudden"
+            ]
+        },
+        "start": {
+            "type": "string",
+            "name": "Size or sequence (W, E_0, 0,1,2)",
+            "default": "W^W",
+            "filter": "0123456789WwEe_^*(), "
+        },
+        "n": {
+            "type": "int",
+            "name": "Starting [n]",
+            "default": 3,
+            "min": 1,
+            "max": 100
+        },
+        "m": {
+            "type": "int",
+            "name": "Encoded Cage max length (M)",
+            "default": 3,
+            "min": 1,
+            "max": 100
+        },
+        "per-press": {
+            "type": "int",
+            "name": "Clicks per button press",
+            "default": 1,
+            "min": 1,
+            "max": 10000
+        },
+        "iterations": {
+            "type": "int",
+            "name": "Iterations",
+            "default": 1,
+            "min": 1,
+            "max": 100
+        }
+    }
+}
